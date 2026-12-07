@@ -1,0 +1,28 @@
+[project]
+name = "student-mongo-with-orm"
+version = "0.1.0"
+description = "Student Management API using FastAPI and MongoDB"
+authors = [
+    {name = "Abhishek-sharma774",email = "abhishekji774@gmail.com"}
+]
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "fastapi (>=0.165.1,<0.166.0)",
+    "beanie (>=2.2.0,<3.0.0)",
+    "pymongo (>=4.20.2,<5.0.0)",
+    "uvicorn (>=0.55.0,<0.56.0)",
+    "pydantic-settings (>=2.16.4,<3.0.0)",
+    "python-dotenv (>=1.2.4,<2.0.0)",
+    "email-validator (>=2.4.0,<3.0.0)",
+    "colorlog (>=6.12.0,<7.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "ruff (>=0.17.6,<0.18.0)"
+]

@@ -1,12 +1,11 @@
-
-from fastapi import FastAPI
 from contextlib import asynccontextmanager
 
-from app.database.connection import connect_database, client
+from fastapi import FastAPI
 
+from app.database.connection import client, connect_database
+from app.routes.student_routes import router as common_router
 from app.routes.v1.student_routes import router as v1_router
 from app.routes.v2.student_routes import router as v2_router
-from app.routes.student_routes import router as common_router
 
 
 @asynccontextmanager
@@ -23,7 +22,7 @@ app = FastAPI(
     title="Student Management API",
     description="Student Management API using FastAPI and MongoDB",
     version="1.0.0",
-    lifespan=lifespan
+    lifespan=lifespan,
 )
 
 

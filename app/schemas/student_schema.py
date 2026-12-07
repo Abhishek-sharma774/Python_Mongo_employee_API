@@ -1,5 +1,6 @@
 from pydantic import BaseModel, EmailStr, Field
 
+
 class StudentCreate(BaseModel):
     name: str
     age: int = Field(gt=0, lt=100)
